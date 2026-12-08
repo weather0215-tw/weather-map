@@ -10,13 +10,13 @@ importers:
     devDependencies:
       wrangler:
         specifier: ^4.132.0
-        version: 4.171.1(@types/node@26.6.11)
+        version: 4.171.0(@types/node@26.6.11)
 
   packages/taiwan-map:
     devDependencies:
       '@maplibre/maplibre-react-native':
-        specifier: 11.3.6
-        version: 11.3.6(@types/geojson@7946.0.16)(@types/react@19.3.3)(react-native@0.88.1(@babel/core@7.29.17(supports-color@10.2.2))(@types/react@19.3.3)(react@19.3.0)(supports-color@10.2.2))(react@19.3.0)
+        specifier: 11.5.2
+        version: 11.5.2(@types/geojson@7946.0.16)(@types/react@19.3.3)(react-native@0.88.1(@babel/core@7.29.17(supports-color@10.2.2))(@types/react@19.3.3)(react@19.3.0)(supports-color@10.2.2))(react@19.3.0)
       '@types/react':
         specifier: ~19.3.0
         version: 19.3.3
@@ -221,38 +221,38 @@ packages:
       workerd:
         optional: true
 
-  '@cloudflare/workerd-darwin-64@1.20261203.1':
-    resolution: {integrity: sha512-Fnzz5tu3EecxZbbiK5gEmHHBB7P2elVu52J8CiJcErHjXC3Dcw1ttsT/KOcaab0Ahu67wCmspr9+SeKSZVU5jA==}
+  '@cloudflare/workerd-darwin-64@1.20261201.1':
+    resolution: {integrity: sha512-3zYOvrvOa2sPrNygPEsrODlvGwq20znmw2pWndOSKPWg2cepdBZfmty90/GhWJJXxmZk6ZSNORFsUEqGTjIBjQ==}
     engines: {node: '>=16'}
     cpu: [x64]
     os: [darwin]
 
-  '@cloudflare/workerd-darwin-arm64@1.20261203.1':
-    resolution: {integrity: sha512-vo7FUVyEwu/LJkWQr6VKT4GrVg60LjFx0abKlrJgjmyw26tQsxqIMCmTZ/RmM7cdtsV0P3IndR6qwo5vsEuVnQ==}
+  '@cloudflare/workerd-darwin-arm64@1.20261201.1':
+    resolution: {integrity: sha512-oc6uK56CE/VktpEU+cCIKg/o25GwWXPgJjzab7kKUss23Gu3Xqw1y5XKoXnozx40rDmceF4dPXslFGH4dTEtRw==}
     engines: {node: '>=16'}
     cpu: [arm64]
     os: [darwin]
 
-  '@cloudflare/workerd-linux-64@1.20261203.1':
-    resolution: {integrity: sha512-HrQXjSuLzo3pC5N3ACkpXUcwwlq9BAmhr3dO4GVkKdn+IvQzQ7s6WWzTjt8Wv4ONdHAarxEijShs9L0uPOZ0TA==}
+  '@cloudflare/workerd-linux-64@1.20261201.1':
+    resolution: {integrity: sha512-Y+ON1Pd7EFHZXu82kSHC+8/+tcBuSxGPEW0jGU6YC0xk4iY3iieHcDYe9vQDD/NulBZDNqN4eOKJHj8SVR5plQ==}
     engines: {node: '>=16'}
     cpu: [x64]
     os: [linux]
 
-  '@cloudflare/workerd-linux-arm64@1.20261203.1':
-    resolution: {integrity: sha512-4YguRJiFVKIh/m05E+jukccpw8LrB3ug/SfD20BzRNDDqb/WwUbOkT2DrXh8DpztlAhAf72ff1q9NdUlpDvi0A==}
+  '@cloudflare/workerd-linux-arm64@1.20261201.1':
+    resolution: {integrity: sha512-9uTVy8ArDk4hvSUlNv03tZP5la9pXPJUw50STbT2UOT40OmDEN8m/ZGAqyOB0Kki7bJwrJGBzZnTyL0x5gGFRQ==}
     engines: {node: '>=16'}
     cpu: [arm64]
     os: [linux]
 
-  '@cloudflare/workerd-windows-64@1.20261203.1':
-    resolution: {integrity: sha512-CAWQIeInbesMRimI8mMdu7vMQF3/qSawVH0TWXX86yPb8z1hX/EY260GmtaD1FPKC/n6b06qmrSAPQCaFaL+lw==}
+  '@cloudflare/workerd-windows-64@1.20261201.1':
+    resolution: {integrity: sha512-Vbvb6HttqEwIoB2SNhDfySyubnD+R8aTGv9lqEfg/AFhyqzm6llmRFUuqlCCPp3pNgRGSI1DUhqUVked0A6Pag==}
     engines: {node: '>=16'}
     cpu: [x64]
     os: [win32]
 
-  '@cloudflare/workers-utils@0.62.0':
-    resolution: {integrity: sha512-yGG24Wt9gvUckpe+BpseyKWt+q1GjstUofD6hxpkRWw3P2jXZ+ZqxzGLwI3tZVaN1A1gfl45kfjzCIyXorUyBA==}
+  '@cloudflare/workers-utils@0.61.0':
+    resolution: {integrity: sha512-xJaWBTrLAn/umnvegxIrGemY8wUnKQecmHlPKOcvOHMiLrpKklipTK1XbOk2Qzivpx5yZsiDIjAv9uU8TTIJ6Q==}
     peerDependencies:
       vitest: ^4.1.0 || ^5.0.0
     peerDependenciesMeta:
@@ -781,18 +781,18 @@ packages:
   '@mapbox/point-geometry@0.1.0':
     resolution: {integrity: sha512-6j56HdLTwWGO0fJPlrZtdU/B13q8Uwmo18Ck2GnGgN9PCFyKTZ3UbXeEdRFh18i9XQ92eH2VdtpJHpBD3aripQ==}
 
-  '@mapbox/unitbezier@0.0.1':
-    resolution: {integrity: sha512-nMkuDXFv60aBr9soUG5q+GvZYL+2KZHVvsqFCzqnkGEf46U2fvmytHaEVc1/YZbiLn8X+eR3QzX1+dwDO1lxlw==}
+  '@mapbox/unitbezier@1.0.0':
+    resolution: {integrity: sha512-fqd515fjBmANKGGsQ286E2Wvj/XvDFpGzwJxq4CI6jMQue6Oy04uCKp+JWKF00xRTmk6cEu1jPJ9p3xqH8YWqQ==}
 
   '@mapbox/vector-tile@1.3.1':
     resolution: {integrity: sha512-MCEddb8u44/xfQ3oD+Srl/tNcQoqTw3goGk2oLsrFxOTc3dUp+kAnby3PvAeeBYSMSjSPD1nd1AJA6W49WnoUw==}
 
-  '@maplibre/maplibre-gl-style-spec@24.8.5':
-    resolution: {integrity: sha512-EzEJmMt6thioRH7GI9LWS7ahXTcAhAPGWCe6oTP2Ps4YnsXOOAfeqx854lZaiDnwURfHmcCKV1mr6oo0i23x6w==}
+  '@maplibre/maplibre-gl-style-spec@26.4.4':
+    resolution: {integrity: sha512-hG4RZR4PBd/+6A3ODdZ3AnQRF106ZQk1y3bhwDg8bH/A4Oz2tnRUJVVWs9BZa6gXZ1d3UKe89C+Mm+olGBELvA==}
     hasBin: true
 
-  '@maplibre/maplibre-react-native@11.3.6':
-    resolution: {integrity: sha512-XLl8mR7ogThpJKHnxG7PGK2TB9CwJJa8xOM2emsTgVGBzQZ3cc5mfW+mSTwP3PbBDfJe/WSFOIfOU2oHMD5mZQ==}
+  '@maplibre/maplibre-react-native@11.5.2':
+    resolution: {integrity: sha512-2wvgT9jIGSUd4u8/WsllgKn/EkAQR2Kop7keyQyGNV+vz8oRrTTO+wKo/4HLF9UEWx5z0E32HOVfL+R6n7mT7g==}
     peerDependencies:
       '@types/geojson': ^7946.0.0
       '@types/react': '>=19.1.0'
@@ -1740,8 +1740,8 @@ packages:
     engines: {node: '>=4'}
     hasBin: true
 
-  miniflare@5.20261203.0-beta:
-    resolution: {integrity: sha512-X40QLE3WRLbw4Cj3XoMQHCrNqQ3urpg86or4/jg2K6HIlCSGrs2Qq52IzQ7CrB++385GNll0gsdvFW0yfJG19A==}
+  miniflare@5.20261201.0-beta:
+    resolution: {integrity: sha512-fzuDddbIUf8kSsip5APBAoA3zniIrSdSiiIycXRBFB06B4zC8/++0NEeXu9JelO8ezcKsJpViM8BsL7CzNFNpQ==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
       kerberos: ^2.0.0
@@ -2212,17 +2212,17 @@ packages:
   wkt-parser@1.9.0:
     resolution: {integrity: sha512-0muBykCBpbUgMPqmH+2rlvFlFwwH1kdgIMa0YbaQ/JZAlyWCv8Fa4HFSbEvZs2gYRaqJP/0D8xSI1G7Z4tn0vw==}
 
-  workerd@1.20261203.1:
-    resolution: {integrity: sha512-ZsKPZTy0ImjXNXWBwZTcLF6G/yVbAjoZj6s5EH7VDf2I/VH2+Vj8P0WcFrmS3l7u46T2/XT2gAmZ7innMRpc8g==}
+  workerd@1.20261201.1:
+    resolution: {integrity: sha512-HbaelaaUD7TvytkuIadqsHyHIV95bIdP9GCFKhcPFc1hsvBXNOAhC97cpgl9YLlWuql2AGBFzchyjxmjQv5Biw==}
     engines: {node: '>=16'}
     hasBin: true
 
-  wrangler@4.171.1:
-    resolution: {integrity: sha512-oNxKYoWvdbeplwx7SxfgZBDj4ODGsp0h53Ickuv/I4PpQ4zQqjgp1MZIJnl3V+NpTXp4WJS58STIFmN6ASZg6g==}
+  wrangler@4.171.0:
+    resolution: {integrity: sha512-pXilcA3/5anwhJxMXvkI+FAG6s4zReAMdIVqprK14duLgAoV6/CLBsg1Zl30nUuflUCMiIWJzDvAUiFSNJDi3w==}
     engines: {node: '>=22.12.0'}
     hasBin: true
     peerDependencies:
-      '@cloudflare/workers-types': ^5.20261203.1
+      '@cloudflare/workers-types': ^5.20261201.1
     peerDependenciesMeta:
       '@cloudflare/workers-types':
         optional: true
@@ -2553,28 +2553,28 @@ snapshots:
 
   '@cloudflare/kv-asset-handler@0.5.1': {}
 
-  '@cloudflare/unenv-preset@2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261203.1)':
+  '@cloudflare/unenv-preset@2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261201.1)':
     dependencies:
       unenv: 2.0.0-rc.24
     optionalDependencies:
-      workerd: 1.20261203.1
+      workerd: 1.20261201.1
 
-  '@cloudflare/workerd-darwin-64@1.20261203.1':
+  '@cloudflare/workerd-darwin-64@1.20261201.1':
     optional: true
 
-  '@cloudflare/workerd-darwin-arm64@1.20261203.1':
+  '@cloudflare/workerd-darwin-arm64@1.20261201.1':
     optional: true
 
-  '@cloudflare/workerd-linux-64@1.20261203.1':
+  '@cloudflare/workerd-linux-64@1.20261201.1':
     optional: true
 
-  '@cloudflare/workerd-linux-arm64@1.20261203.1':
+  '@cloudflare/workerd-linux-arm64@1.20261201.1':
     optional: true
 
-  '@cloudflare/workerd-windows-64@1.20261203.1':
+  '@cloudflare/workerd-windows-64@1.20261201.1':
     optional: true
 
-  '@cloudflare/workers-utils@0.62.0':
+  '@cloudflare/workers-utils@0.61.0':
     dependencies:
       '@cspotcode/source-map-support': 0.8.1
       chalk: 5.3.0
@@ -2900,24 +2900,24 @@ snapshots:
 
   '@mapbox/point-geometry@0.1.0': {}
 
-  '@mapbox/unitbezier@0.0.1': {}
+  '@mapbox/unitbezier@1.0.0': {}
 
   '@mapbox/vector-tile@1.3.1':
     dependencies:
       '@mapbox/point-geometry': 0.1.0
 
-  '@maplibre/maplibre-gl-style-spec@24.8.5':
+  '@maplibre/maplibre-gl-style-spec@26.4.4':
     dependencies:
       '@mapbox/jsonlint-lines-primitives': 2.0.3
-      '@mapbox/unitbezier': 0.0.1
+      '@mapbox/unitbezier': 1.0.0
       json-stringify-pretty-compact: 4.0.0
       minimist: 1.2.8
       quickselect: 3.0.0
       tinyqueue: 3.0.0
 
-  '@maplibre/maplibre-react-native@11.3.6(@types/geojson@7946.0.16)(@types/react@19.3.3)(react-native@0.88.1(@babel/core@7.29.17(supports-color@10.2.2))(@types/react@19.3.3)(react@19.3.0)(supports-color@10.2.2))(react@19.3.0)':
+  '@maplibre/maplibre-react-native@11.5.2(@types/geojson@7946.0.16)(@types/react@19.3.3)(react-native@0.88.1(@babel/core@7.29.17(supports-color@10.2.2))(@types/react@19.3.3)(react@19.3.0)(supports-color@10.2.2))(react@19.3.0)':
     dependencies:
-      '@maplibre/maplibre-gl-style-spec': 24.8.5
+      '@maplibre/maplibre-gl-style-spec': 26.4.4
       '@turf/distance': 7.5.1
       '@turf/helpers': 7.5.1
       '@turf/length': 7.5.1
@@ -3937,12 +3937,12 @@ snapshots:
 
   mime@1.6.0: {}
 
-  miniflare@5.20261203.0-beta(@types/node@26.6.11):
+  miniflare@5.20261201.0-beta(@types/node@26.6.11):
     dependencies:
       '@cspotcode/source-map-support': 0.8.1
       sharp: 0.35.5(@types/node@26.6.11)
       undici: 7.30.2
-      workerd: 1.20261203.1
+      workerd: 1.20261201.1
       ws: 8.23.1
       youch: 4.1.0-beta.10
     transitivePeerDependencies:
@@ -4443,29 +4443,29 @@ snapshots:
 
   wkt-parser@1.9.0: {}
 
-  workerd@1.20261203.1:
+  workerd@1.20261201.1:
     optionalDependencies:
-      '@cloudflare/workerd-darwin-64': 1.20261203.1
-      '@cloudflare/workerd-darwin-arm64': 1.20261203.1
-      '@cloudflare/workerd-linux-64': 1.20261203.1
-      '@cloudflare/workerd-linux-arm64': 1.20261203.1
-      '@cloudflare/workerd-windows-64': 1.20261203.1
+      '@cloudflare/workerd-darwin-64': 1.20261201.1
+      '@cloudflare/workerd-darwin-arm64': 1.20261201.1
+      '@cloudflare/workerd-linux-64': 1.20261201.1
+      '@cloudflare/workerd-linux-arm64': 1.20261201.1
+      '@cloudflare/workerd-windows-64': 1.20261201.1
 
-  wrangler@4.171.1(@types/node@26.6.11):
+  wrangler@4.171.0(@types/node@26.6.11):
     dependencies:
       '@cloudflare/kv-asset-handler': 0.5.1
-      '@cloudflare/unenv-preset': 2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261203.1)
-      '@cloudflare/workers-utils': 0.62.0
+      '@cloudflare/unenv-preset': 2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261201.1)
+      '@cloudflare/workers-utils': 0.61.0
       '@cspotcode/source-map-support': 0.8.1
       '@types/yargs': 17.0.24
       cloudflare: 5.2.0
       devtools-protocol: 0.0.1182435
       esbuild: 0.28.2
-      miniflare: 5.20261203.0-beta(@types/node@26.6.11)
+      miniflare: 5.20261201.0-beta(@types/node@26.6.11)
       path-to-regexp: 6.3.0
       undici: 7.30.2
       unenv: 2.0.0-rc.24
-      workerd: 1.20261203.1
+      workerd: 1.20261201.1
     optionalDependencies:
       fsevents: 2.3.3
     transitivePeerDependencies:
