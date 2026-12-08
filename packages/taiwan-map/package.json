@@ -34,7 +34,7 @@
   "devDependencies": {
     "@maplibre/maplibre-react-native": "11.3.6",
     "@types/react": "~19.3.0",
-    "react": "19.3.0",
+    "react": "19.3.1",
     "react-native": "0.88.1",
     "react-native-svg": "15.16.0",
     "tsup": "^8.5.0",
