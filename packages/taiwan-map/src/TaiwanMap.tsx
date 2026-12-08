@@ -1,5 +1,5 @@
 import { useMemo } from 'react';
-import { NativeModules, View } from 'react-native';
+import { NativeModules, TurboModuleRegistry, View } from 'react-native';
 import Svg, { Path } from 'react-native-svg';
 import { MAIN_GROUP_BBOX, taiwanIslands } from './data/taiwan-islands';
 import { createTaiwanMapStyle } from './style';
@@ -13,8 +13,23 @@ const DEFAULT_PADDING: MapPadding = { top: 24, right: 20, bottom: 24, left: 20 }
 
 let mapLibreModule: MapLibreModule | null | undefined;
 
+/**
+ * React Native 0.76+ runs the new architecture by default, where native modules
+ * are registered as TurboModules. `NativeModules` still covers legacy access,
+ * but checking TurboModuleRegistry as well keeps Expo dev clients and release
+ * builds from falling back to the SVG map even though MapLibre is installed.
+ */
+function hasMapLibreNativeModule(): boolean {
+  if (NativeModules.MLRNCameraModule) return true;
+  try {
+    return Boolean(TurboModuleRegistry.get('MLRNCameraModule'));
+  } catch {
+    return false;
+  }
+}
+
 export function getMapLibreModule(): MapLibreModule | null {
-  if (!NativeModules.MLRNCameraModule) return null;
+  if (!hasMapLibreNativeModule()) return null;
   if (mapLibreModule !== undefined) return mapLibreModule;
 
   try {
