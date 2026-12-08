@@ -1,0 +1,23 @@
+{
+  "name": "weather-map",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Taiwan map package, tile pipeline and tile worker",
+  "license": "UNLICENSED",
+  "packageManager": "pnpm@11.28.6",
+  "scripts": {
+    "build": "pnpm --filter @weather0215-tw/taiwan-map build",
+    "typecheck": "pnpm --filter @weather0215-tw/taiwan-map typecheck",
+    "publish:package": "pnpm --filter @weather0215-tw/taiwan-map publish --no-git-checks",
+    "deploy:worker": "wrangler deploy --config worker/wrangler.map.jsonc",
+    "tiles:fetch": "pnpm --filter @weather0215-tw/map-tiles fetch",
+    "tiles:base": "pnpm --filter @weather0215-tw/map-tiles base",
+    "tiles:dtm": "pnpm --filter @weather0215-tw/map-tiles dtm",
+    "tiles:terrain": "pnpm --filter @weather0215-tw/map-tiles terrain",
+    "tiles:upload": "pnpm --filter @weather0215-tw/map-tiles upload"
+  },
+  "devDependencies": {
+    "wrangler": "^4.132.0"
+  }
+}

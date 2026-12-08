@@ -1,0 +1,46 @@
+{
+  "name": "@weather0215-tw/taiwan-map",
+  "version": "0.1.0",
+  "description": "Reusable MapLibre map for Taiwan, with an SVG fallback",
+  "license": "UNLICENSED",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "react-native": "./dist/index.js",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "react-native": "./dist/index.js",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@maplibre/maplibre-react-native": ">=11",
+    "react": ">=19",
+    "react-native": ">=0.88",
+    "react-native-svg": ">=15"
+  },
+  "devDependencies": {
+    "@maplibre/maplibre-react-native": "11.3.6",
+    "@types/react": "~19.3.0",
+    "react": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-svg": "15.16.0",
+    "tsup": "^8.5.0",
+    "typescript": "~6.0.3"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
