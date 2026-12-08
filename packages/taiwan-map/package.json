@@ -1,17 +1,17 @@
 {
   "name": "@weather0215-tw/taiwan-map",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Reusable MapLibre map for Taiwan, with an SVG fallback",
   "license": "UNLICENSED",
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "react-native": "./dist/index.js",
+  "react-native": "./dist/index.cjs",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
-      "react-native": "./dist/index.js",
+      "react-native": "./dist/index.cjs",
       "import": "./dist/index.js",
       "require": "./dist/index.cjs"
     }
