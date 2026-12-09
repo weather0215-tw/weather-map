@@ -60,12 +60,17 @@ export function TaiwanMap({
   showLogo = false,
 }: TaiwanMapProps) {
   const mapLibre = getMapLibreModule();
+  // 沒有圖磚 URL 時不建立任何 source：套件不提供第三方預設圖磚。
+  const hasTiles = Boolean(tileUrl);
   const mapStyle = useMemo(
-    () => createTaiwanMapStyle({ tileUrl, terrainUrl, tileMaxZoom, attribution, theme }),
+    () =>
+      tileUrl
+        ? createTaiwanMapStyle({ tileUrl, terrainUrl, tileMaxZoom, attribution, theme })
+        : null,
     [tileUrl, terrainUrl, tileMaxZoom, attribution, theme],
   );
 
-  if (!mapLibre) {
+  if (!mapLibre || !hasTiles || !mapStyle) {
     return <>{fallback ?? <TaiwanMapFallback theme={theme} />}</>;
   }
 

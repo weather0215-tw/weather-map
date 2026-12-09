@@ -1,6 +1,6 @@
 {
   "name": "@weather0215-tw/taiwan-map",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "description": "Reusable MapLibre map for Taiwan, with an SVG fallback",
   "license": "UNLICENSED",
   "type": "module",

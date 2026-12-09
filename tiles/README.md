@@ -50,15 +50,14 @@ edge cache and counts every request as an R2 read.
 
 ## Map style
 
-The style defaults to ExpTech tiles when no custom URL is provided. When
-`tileUrl` is set, it uses the self-hosted tiles and `land` is capped at z5 so
-MapLibre can overzoom the world land layer.
+The style requires an explicit tile URL. Without one, the package renders the
+SVG fallback and makes no tile requests; it never falls back to third-party
+tiles. `land` is capped at z5 so MapLibre can overzoom the world land layer.
 
 ## Data licences
 
 - Natural Earth: public domain
 - 內政部國土測繪中心 county/town boundaries: 政府資料開放授權條款第 1 版
 - 內政部地政司 20m DTM: 政府資料開放授權條款第 1 版
-- ExpTech tiles, when used as the fallback: ExpTechTW
 
 Keep the attribution in the app's licences page.

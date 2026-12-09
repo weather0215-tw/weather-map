@@ -56,7 +56,8 @@ Pass the tile URLs from the app:
 />
 ```
 
-If `tileUrl` is omitted, the package uses the ExpTech fallback tiles. If it is
+If `tileUrl` is omitted, the map renders the SVG fallback and makes no tile
+requests. The package never falls back to third-party tiles. When `tileUrl` is
 set, the package uses the self-hosted tiles and caps the world land layer at z5.
 
 ## Tile worker

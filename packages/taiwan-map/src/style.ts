@@ -2,55 +2,55 @@ import type { StyleSpecification } from '@maplibre/maplibre-react-native';
 import { DEFAULT_TAIWAN_MAP_THEME } from './theme';
 import type { TaiwanMapTheme } from './types';
 
-export const DEFAULT_TILE_URL =
-  'https://static.lb.exptech.dev/api/v1/map/tiles/{z}/{x}/{y}.pbf';
-
 const LAND_SOURCE_MAX_ZOOM = 5;
 const TERRAIN_BOUNDS: [number, number, number, number] = [118.0, 21.8, 122.1, 25.4];
 const TERRAIN_MAX_ZOOM = 12;
 
 export interface TaiwanMapStyleOptions {
-  tileUrl?: string;
+  /** 自架圖磚 URL；不使用任何第三方預設圖磚。 */
+  tileUrl: string;
   terrainUrl?: string;
   tileMaxZoom?: number;
   attribution?: string;
   theme?: Partial<TaiwanMapTheme>;
 }
 
+/**
+ * 建立台灣地圖樣式。
+ *
+ * 只有呼叫端明確提供圖磚 URL 時才會建立 vector source；套件本身不再內建
+ * ExpTechTW 或其他第三方圖磚，避免在未設定時偷偷載入別人的資料。
+ */
 export function createTaiwanMapStyle({
   tileUrl,
   terrainUrl,
   tileMaxZoom,
   attribution,
   theme: themeOverrides,
-}: TaiwanMapStyleOptions = {}): StyleSpecification {
+}: TaiwanMapStyleOptions): StyleSpecification {
+  if (!tileUrl) {
+    throw new Error('createTaiwanMapStyle 需要 tileUrl；套件不提供第三方預設圖磚。');
+  }
+
   const theme = { ...DEFAULT_TAIWAN_MAP_THEME, ...themeOverrides };
-  const isCustom = Boolean(tileUrl && tileUrl !== DEFAULT_TILE_URL);
-  const baseTileUrl = tileUrl || DEFAULT_TILE_URL;
-  const baseMaxZoom = tileMaxZoom ?? (isCustom ? 10 : 12);
-  const sourceAttribution =
-    attribution ?? (isCustom ? 'Natural Earth · 內政部國土測繪中心' : 'ExpTechTW');
-  const landSourceId = isCustom ? 'weathertas-map-land' : 'weathertas-map';
+  const baseMaxZoom = tileMaxZoom ?? 10;
+  const sourceAttribution = attribution ?? 'Natural Earth · 內政部國土測繪中心';
 
   const sources: Record<string, unknown> = {
     'weathertas-map': {
       type: 'vector',
-      tiles: [baseTileUrl],
+      tiles: [tileUrl],
       minzoom: 0,
       maxzoom: baseMaxZoom,
       attribution: sourceAttribution,
     },
-    ...(isCustom
-      ? {
-          'weathertas-map-land': {
-            type: 'vector',
-            tiles: [baseTileUrl],
-            minzoom: 0,
-            maxzoom: LAND_SOURCE_MAX_ZOOM,
-            attribution: sourceAttribution,
-          },
-        }
-      : {}),
+    'weathertas-map-land': {
+      type: 'vector',
+      tiles: [tileUrl],
+      minzoom: 0,
+      maxzoom: LAND_SOURCE_MAX_ZOOM,
+      attribution: sourceAttribution,
+    },
     ...(terrainUrl
       ? {
           terrain: {
@@ -71,7 +71,7 @@ export function createTaiwanMapStyle({
     {
       id: 'land',
       type: 'fill',
-      source: landSourceId,
+      source: 'weathertas-map-land',
       'source-layer': 'land',
       paint: { 'fill-color': theme.land },
     },
@@ -127,10 +127,11 @@ export function createTaiwanMapStyle({
     },
   ];
 
-  return {
+  const style: Record<string, unknown> = {
     version: 8,
-    glyphs: theme.glyphs,
     sources,
     layers,
-  } as StyleSpecification;
+  };
+  if (theme.glyphs) style.glyphs = theme.glyphs;
+  return style as StyleSpecification;
 }
